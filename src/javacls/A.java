@@ -1,0 +1,6 @@
+package javacls;
+
+class A  {
+
+}
+
